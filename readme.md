@@ -30,7 +30,7 @@ style.css       # Styling for the app
 
 ## Screenshots
 
-![Expense Tracker Screenshot](.) <!-- Add a screenshot if available -->
+![Expense Tracker Screenshot](Screenshot%202025-08-03%20153238.png) <!-- Add a screenshot if available -->
 
 ## License
 
